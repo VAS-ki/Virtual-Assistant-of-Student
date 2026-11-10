@@ -1,0 +1,50 @@
+{
+  "mode": "llm",
+  "model": "GigaChat",
+  "set": "gold (ручной набор, 125 вопросов)",
+  "method": "полный прогон ручного набора с новыми промптами и критиком; 36 вопросов, затронутых последними правками (отказы и токенизация), прогнаны повторно; ответы пересчитаны с русскими эталонами для вопросов к английским лекциям (eval/answers_llm.json)",
+  "gold": {
+    "n": 105,
+    "recall@5": 0.857,
+    "source_accuracy": 0.79,
+    "answer_accuracy": 0.933,
+    "false_refusals": 0.057
+  },
+  "gold_by_type": {
+    "direct": {
+      "n": 85,
+      "recall@5": 0.929,
+      "source_accuracy": 0.835,
+      "answer_accuracy": 0.965,
+      "false_refusals": 0.024
+    },
+    "paraphrase": {
+      "n": 8,
+      "recall@5": 0.75,
+      "source_accuracy": 0.75,
+      "answer_accuracy": 0.75,
+      "false_refusals": 0.25
+    },
+    "cross_lang": {
+      "n": 12,
+      "recall@5": 0.417,
+      "source_accuracy": 0.5,
+      "answer_accuracy": 0.833,
+      "false_refusals": 0.167
+    }
+  },
+  "refusals": {
+    "all": 1.0,
+    "out_of_scope": 1.0,
+    "near_miss": 1.0,
+    "n": 20
+  },
+  "latency_median_ms": 700,
+  "latency_p95_ms": 1161,
+  "baseline_before_prompt_fix": {
+    "answer_accuracy": 0.448,
+    "source_accuracy": 0.752,
+    "refusals_all": 0.85,
+    "note": "первый прогон: старые промпты и строгая проверка дословного совпадения; ответы не сохранялись"
+  }
+}

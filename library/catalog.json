@@ -1,0 +1,6 @@
+[
+  {"file": "algorithms.md", "title": "Алгоритмы и структуры данных", "emoji": "🧩", "semester": 3, "subject": "Алгоритмы"},
+  {"file": "linear_algebra.md", "title": "Линейная алгебра", "emoji": "📐", "semester": 1, "subject": "Линейная алгебра"},
+  {"file": "physics_mechanics.md", "title": "Физика: механика", "emoji": "🍎", "semester": 1, "subject": "Физика"},
+  {"file": "python_programming.md", "title": "Программирование на Python", "emoji": "🐍", "semester": 1, "subject": "Программирование"}
+]

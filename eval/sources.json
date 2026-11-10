@@ -1,0 +1,1080 @@
+[
+  {
+    "id": "mipt_vectors",
+    "university": "МФТИ",
+    "title": "Векторы. Введение в линейные пространства",
+    "author": "С.В. Иванова, кафедра высшей математики МФТИ",
+    "lang": "ru",
+    "url": "https://old.mipt.ru/education/chair/mathematics/study/methods/%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0_%D0%92_%D0%92%D0%B2%D0%9B%D0%9F.pdf",
+    "file": "mipt_vectors.pdf",
+    "license": "© авторы / МФТИ; публично размещено на сайте кафедры, не распространяем",
+    "short": "Векторы и линейные пространства",
+    "subject": "Линейная алгебра",
+    "semester": 1
+  },
+  {
+    "id": "mipt_random_variables",
+    "university": "МФТИ",
+    "title": "Случайные величины и их распределения",
+    "author": "С.С. Самарова, кафедра высшей математики МФТИ",
+    "lang": "ru",
+    "url": "https://old.mipt.ru/education/chair/mathematics/study/methods/%D0%A1%D0%92%D0%B8%D0%A0_%D0%A1%D0%B0%D0%BC%D0%B0%D1%80%D0%BE%D0%B2%D0%B0(2).pdf",
+    "file": "mipt_random_variables.pdf",
+    "license": "© авторы / МФТИ; публично размещено на сайте кафедры, не распространяем",
+    "short": "Случайные величины",
+    "subject": "Теория вероятностей",
+    "semester": 3
+  },
+  {
+    "id": "mephi_physics",
+    "university": "НИЯУ МИФИ",
+    "title": "Конспект лекций по физике для учащихся профильных физико-математических классов",
+    "author": "под ред. А.А. Богданова, НИЯУ МИФИ, 2011",
+    "lang": "ru",
+    "url": "https://www.1511.ru/storage/file/12221/%D0%9A%D0%BE%D0%BD%D1%81%D0%BF%D0%B5%D0%BA%D1%82%20%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B9%20%D0%BF%D0%BE%20%D1%84%D0%B8%D0%B7%D0%B8%D0%BA%D0%B5%2011%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81.%20%D0%BF.%D1%80.%20%D0%90.%D0%90.%20%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0.pdf",
+    "file": "mephi_physics.pdf",
+    "license": "© НИЯУ МИФИ, 2011; публично размещено лицеем 1511 при МИФИ, не распространяем",
+    "short": "Колебания, волны, оптика, атом",
+    "subject": "Физика",
+    "semester": 2
+  },
+  {
+    "id": "bmstu_algorithms",
+    "university": "МГТУ",
+    "title": "Разработка алгоритмов простейших программ (методические указания, кафедра ИУ6)",
+    "author": "кафедра ИУ6 МГТУ им. Н.Э. Баумана",
+    "lang": "ru",
+    "url": "https://e-learning.bmstu.ru/iu6/pluginfile.php/2978/mod_data/content/1492/FIRST_PROG_ALG.pdf",
+    "file": "bmstu_algorithms.pdf",
+    "license": "© МГТУ им. Н.Э. Баумана; публично размещено на e-learning.bmstu.ru, не распространяем",
+    "short": "Алгоритмы простейших программ",
+    "subject": "Программирование",
+    "semester": 1
+  },
+  {
+    "id": "oxford_linear_algebra",
+    "university": "University of Oxford",
+    "title": "Linear Algebra I, Michaelmas Term 2022 (Prelims M1)",
+    "author": "Mathematical Institute, University of Oxford",
+    "lang": "en",
+    "url": "https://courses.maths.ox.ac.uk/pluginfile.php/25471/mod_folder/content/0/lecture_notes22.pdf?forcedownload=1",
+    "file": "oxford_linear_algebra.pdf",
+    "license": "© University of Oxford; guest access на courses.maths.ox.ac.uk, не распространяем",
+    "short": "Linear Algebra I",
+    "subject": "Линейная алгебра",
+    "semester": 1
+  },
+  {
+    "id": "mit_6006",
+    "university": "MIT",
+    "title": "6.006 Introduction to Algorithms (Spring 2020)",
+    "short": "6.006 Algorithms",
+    "subject": "Алгоритмы",
+    "semester": 3,
+    "lang": "en",
+    "license": "CC BY-NC-SA 4.0",
+    "lectures": [
+      {
+        "title": "Lecture 1",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec1/",
+        "file": "mit_6006/01.pdf"
+      },
+      {
+        "title": "Lecture 2",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec2/",
+        "file": "mit_6006/02.pdf"
+      },
+      {
+        "title": "Lecture 3",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec3/",
+        "file": "mit_6006/03.pdf"
+      },
+      {
+        "title": "Lecture 4",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec4/",
+        "file": "mit_6006/04.pdf"
+      },
+      {
+        "title": "Lecture 5",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec5/",
+        "file": "mit_6006/05.pdf"
+      },
+      {
+        "title": "Lecture 6",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec6/",
+        "file": "mit_6006/06.pdf"
+      },
+      {
+        "title": "Lecture 7",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec7/",
+        "file": "mit_6006/07.pdf"
+      },
+      {
+        "title": "Lecture 8",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec8/",
+        "file": "mit_6006/08.pdf"
+      },
+      {
+        "title": "Lecture 9",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec9/",
+        "file": "mit_6006/09.pdf"
+      },
+      {
+        "title": "Lecture 10",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec10/",
+        "file": "mit_6006/10.pdf"
+      },
+      {
+        "title": "Lecture 11",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec11/",
+        "file": "mit_6006/11.pdf"
+      },
+      {
+        "title": "Lecture 12",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec12/",
+        "file": "mit_6006/12.pdf"
+      },
+      {
+        "title": "Lecture 13",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec13/",
+        "file": "mit_6006/13.pdf"
+      },
+      {
+        "title": "Lecture 14",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec14/",
+        "file": "mit_6006/14.pdf"
+      },
+      {
+        "title": "Lecture 15",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec15/",
+        "file": "mit_6006/15.pdf"
+      },
+      {
+        "title": "Lecture 16",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec16/",
+        "file": "mit_6006/16.pdf"
+      },
+      {
+        "title": "Lecture 17",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec17/",
+        "file": "mit_6006/17.pdf"
+      },
+      {
+        "title": "Lecture 18",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec18_pdf/",
+        "file": "mit_6006/18.pdf"
+      },
+      {
+        "title": "Lecture 19",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec19/",
+        "file": "mit_6006/19.pdf"
+      },
+      {
+        "title": "Lecture 20",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/resources/mit6_006s20_lec20/",
+        "file": "mit_6006/20.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mit_1801",
+    "university": "MIT",
+    "title": "18.01 Single Variable Calculus (Fall 2006)",
+    "short": "18.01 Calculus",
+    "subject": "Математический анализ",
+    "semester": 1,
+    "lang": "en",
+    "license": "CC BY-NC-SA 4.0",
+    "lectures": [
+      {
+        "title": "Lecture 1",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec1/",
+        "file": "mit_1801/01.pdf"
+      },
+      {
+        "title": "Lecture 2",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec2/",
+        "file": "mit_1801/02.pdf"
+      },
+      {
+        "title": "Lecture 3",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec3/",
+        "file": "mit_1801/03.pdf"
+      },
+      {
+        "title": "Lecture 4",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec4/",
+        "file": "mit_1801/04.pdf"
+      },
+      {
+        "title": "Lecture 5",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec5/",
+        "file": "mit_1801/05.pdf"
+      },
+      {
+        "title": "Lecture 6",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec7/",
+        "file": "mit_1801/06.pdf"
+      },
+      {
+        "title": "Lecture 7",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec9/",
+        "file": "mit_1801/07.pdf"
+      },
+      {
+        "title": "Lecture 8",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec10/",
+        "file": "mit_1801/08.pdf"
+      },
+      {
+        "title": "Lecture 9",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec11/",
+        "file": "mit_1801/09.pdf"
+      },
+      {
+        "title": "Lecture 10",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec12/",
+        "file": "mit_1801/10.pdf"
+      },
+      {
+        "title": "Lecture 11",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec13/",
+        "file": "mit_1801/11.pdf"
+      },
+      {
+        "title": "Lecture 12",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec14/",
+        "file": "mit_1801/12.pdf"
+      },
+      {
+        "title": "Lecture 13",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec15/",
+        "file": "mit_1801/13.pdf"
+      },
+      {
+        "title": "Lecture 14",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec16/",
+        "file": "mit_1801/14.pdf"
+      },
+      {
+        "title": "Lecture 15",
+        "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/resources/lec18/",
+        "file": "mit_1801/15.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mit_1803",
+    "university": "MIT",
+    "title": "18.03 Differential Equations (Spring 2010)",
+    "short": "18.03 Differential Equations",
+    "subject": "Дифференциальные уравнения",
+    "semester": 3,
+    "lang": "en",
+    "license": "CC BY-NC-SA 4.0",
+    "lectures": [
+      {
+        "title": "Notes 1",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c01/",
+        "file": "mit_1803/01.pdf"
+      },
+      {
+        "title": "Notes 2",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c02/",
+        "file": "mit_1803/02.pdf"
+      },
+      {
+        "title": "Notes 3",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c03/",
+        "file": "mit_1803/03.pdf"
+      },
+      {
+        "title": "Notes 4",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c04/",
+        "file": "mit_1803/04.pdf"
+      },
+      {
+        "title": "Notes 5",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c05/",
+        "file": "mit_1803/05.pdf"
+      },
+      {
+        "title": "Notes 6",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c06/",
+        "file": "mit_1803/06.pdf"
+      },
+      {
+        "title": "Notes 7",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c07/",
+        "file": "mit_1803/07.pdf"
+      },
+      {
+        "title": "Notes 8",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c08/",
+        "file": "mit_1803/08.pdf"
+      },
+      {
+        "title": "Notes 9",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c09/",
+        "file": "mit_1803/09.pdf"
+      },
+      {
+        "title": "Notes 10",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c11/",
+        "file": "mit_1803/10.pdf"
+      },
+      {
+        "title": "Notes 11",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c12/",
+        "file": "mit_1803/11.pdf"
+      },
+      {
+        "title": "Notes 12",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c13/",
+        "file": "mit_1803/12.pdf"
+      },
+      {
+        "title": "Notes 13",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c14/",
+        "file": "mit_1803/13.pdf"
+      },
+      {
+        "title": "Notes 14",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c15/",
+        "file": "mit_1803/14.pdf"
+      },
+      {
+        "title": "Notes 15",
+        "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/resources/mit18_03s10_c16/",
+        "file": "mit_1803/15.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mit_6042",
+    "university": "MIT",
+    "title": "6.042J Mathematics for Computer Science (Fall 2010)",
+    "short": "6.042J Math for CS",
+    "subject": "Дискретная математика",
+    "semester": 2,
+    "lang": "en",
+    "license": "CC BY-NC-SA 4.0",
+    "lectures": [
+      {
+        "title": "Chapter 1",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap01/",
+        "file": "mit_6042/01.pdf"
+      },
+      {
+        "title": "Chapter 2",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap02/",
+        "file": "mit_6042/02.pdf"
+      },
+      {
+        "title": "Chapter 3",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap03/",
+        "file": "mit_6042/03.pdf"
+      },
+      {
+        "title": "Chapter 4",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap04/",
+        "file": "mit_6042/04.pdf"
+      },
+      {
+        "title": "Chapter 5",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap05/",
+        "file": "mit_6042/05.pdf"
+      },
+      {
+        "title": "Chapter 6",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap06/",
+        "file": "mit_6042/06.pdf"
+      },
+      {
+        "title": "Chapter 7",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap07/",
+        "file": "mit_6042/07.pdf"
+      },
+      {
+        "title": "Chapter 8",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap09/",
+        "file": "mit_6042/08.pdf"
+      },
+      {
+        "title": "Chapter 9",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap10/",
+        "file": "mit_6042/09.pdf"
+      },
+      {
+        "title": "Chapter 10",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap11/",
+        "file": "mit_6042/10.pdf"
+      },
+      {
+        "title": "Chapter 11",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap12/",
+        "file": "mit_6042/11.pdf"
+      },
+      {
+        "title": "Chapter 12",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap13/",
+        "file": "mit_6042/12.pdf"
+      },
+      {
+        "title": "Chapter 13",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap14/",
+        "file": "mit_6042/13.pdf"
+      },
+      {
+        "title": "Chapter 14",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap15/",
+        "file": "mit_6042/14.pdf"
+      },
+      {
+        "title": "Chapter 15",
+        "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/resources/mit6_042jf10_chap16/",
+        "file": "mit_6042/15.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mit_1805",
+    "university": "MIT",
+    "title": "18.05 Introduction to Probability and Statistics (Spring 2022)",
+    "short": "18.05 Probability",
+    "subject": "Теория вероятностей",
+    "semester": 4,
+    "lang": "en",
+    "license": "CC BY-NC-SA 4.0",
+    "lectures": [
+      {
+        "title": "Reading 1",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class01-prep-a_pdf/",
+        "file": "mit_1805/01.pdf"
+      },
+      {
+        "title": "Reading 2",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class01-prep-b_pdf/",
+        "file": "mit_1805/02.pdf"
+      },
+      {
+        "title": "Reading 3",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class02-prep_pdf/",
+        "file": "mit_1805/03.pdf"
+      },
+      {
+        "title": "Reading 4",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class03-prep_pdf/",
+        "file": "mit_1805/04.pdf"
+      },
+      {
+        "title": "Reading 5",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class04-prep-a_pdf/",
+        "file": "mit_1805/05.pdf"
+      },
+      {
+        "title": "Reading 6",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class04-prep-b_pdf/",
+        "file": "mit_1805/06.pdf"
+      },
+      {
+        "title": "Reading 7",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class05-prep-a_pdf/",
+        "file": "mit_1805/07.pdf"
+      },
+      {
+        "title": "Reading 8",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class05-prep-b_pdf/",
+        "file": "mit_1805/08.pdf"
+      },
+      {
+        "title": "Reading 9",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class06-prep-a_pdf/",
+        "file": "mit_1805/09.pdf"
+      },
+      {
+        "title": "Reading 10",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class06-prep-b_pdf/",
+        "file": "mit_1805/10.pdf"
+      },
+      {
+        "title": "Reading 11",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class07-prep-a_pdf/",
+        "file": "mit_1805/11.pdf"
+      },
+      {
+        "title": "Reading 12",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class07-prep-b_pdf/",
+        "file": "mit_1805/12.pdf"
+      },
+      {
+        "title": "Reading 13",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class10-prep-a_pdf/",
+        "file": "mit_1805/13.pdf"
+      },
+      {
+        "title": "Reading 14",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class10-prep-b_pdf/",
+        "file": "mit_1805/14.pdf"
+      },
+      {
+        "title": "Reading 15",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class11-prep_pdf/",
+        "file": "mit_1805/15.pdf"
+      },
+      {
+        "title": "Reading 16",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class12-prep-a_pdf/",
+        "file": "mit_1805/16.pdf"
+      },
+      {
+        "title": "Reading 17",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class12-prep-b_pdf/",
+        "file": "mit_1805/17.pdf"
+      },
+      {
+        "title": "Reading 18",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class13-prep-a_pdf/",
+        "file": "mit_1805/18.pdf"
+      },
+      {
+        "title": "Reading 19",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class13-prep-b_pdf/",
+        "file": "mit_1805/19.pdf"
+      },
+      {
+        "title": "Reading 20",
+        "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class14-prep_pdf/",
+        "file": "mit_1805/20.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mit_801",
+    "university": "MIT",
+    "title": "8.01SC Classical Mechanics, open textbook (Fall 2016)",
+    "short": "8.01 Classical Mechanics",
+    "subject": "Физика",
+    "semester": 1,
+    "lang": "en",
+    "license": "CC BY-NC-SA 4.0",
+    "lectures": [
+      {
+        "title": "Chapter 1",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter1/",
+        "file": "mit_801/01.pdf"
+      },
+      {
+        "title": "Chapter 2",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter2/",
+        "file": "mit_801/02.pdf"
+      },
+      {
+        "title": "Chapter 3",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter3/",
+        "file": "mit_801/03.pdf"
+      },
+      {
+        "title": "Chapter 4",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter4/",
+        "file": "mit_801/04.pdf"
+      },
+      {
+        "title": "Chapter 5",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter5/",
+        "file": "mit_801/05.pdf"
+      },
+      {
+        "title": "Chapter 6",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter6/",
+        "file": "mit_801/06.pdf"
+      },
+      {
+        "title": "Chapter 7",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter7/",
+        "file": "mit_801/07.pdf"
+      },
+      {
+        "title": "Chapter 8",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter8/",
+        "file": "mit_801/08.pdf"
+      },
+      {
+        "title": "Chapter 9",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter9/",
+        "file": "mit_801/09.pdf"
+      },
+      {
+        "title": "Chapter 10",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter10/",
+        "file": "mit_801/10.pdf"
+      },
+      {
+        "title": "Chapter 11",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter11/",
+        "file": "mit_801/11.pdf"
+      },
+      {
+        "title": "Chapter 12",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter12/",
+        "file": "mit_801/12.pdf"
+      },
+      {
+        "title": "Chapter 13",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter13/",
+        "file": "mit_801/13.pdf"
+      },
+      {
+        "title": "Chapter 14",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter14/",
+        "file": "mit_801/14.pdf"
+      },
+      {
+        "title": "Chapter 15",
+        "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/resources/mit8_01scs22_chapter15/",
+        "file": "mit_801/15.pdf"
+      }
+    ]
+  },
+  {
+    "id": "harvard_cs50",
+    "university": "Harvard",
+    "title": "CS50x Introduction to Computer Science, notes",
+    "short": "CS50",
+    "subject": "Программирование",
+    "semester": 1,
+    "lang": "en",
+    "license": "CC BY-NC-SA 4.0",
+    "lectures": [
+      {
+        "title": "Week 0",
+        "url": "https://cs50.harvard.edu/x/notes/0/",
+        "file": "harvard_cs50/00.md"
+      },
+      {
+        "title": "Week 1",
+        "url": "https://cs50.harvard.edu/x/notes/1/",
+        "file": "harvard_cs50/01.md"
+      },
+      {
+        "title": "Week 2",
+        "url": "https://cs50.harvard.edu/x/notes/2/",
+        "file": "harvard_cs50/02.md"
+      },
+      {
+        "title": "Week 3",
+        "url": "https://cs50.harvard.edu/x/notes/3/",
+        "file": "harvard_cs50/03.md"
+      },
+      {
+        "title": "Week 4",
+        "url": "https://cs50.harvard.edu/x/notes/4/",
+        "file": "harvard_cs50/04.md"
+      },
+      {
+        "title": "Week 5",
+        "url": "https://cs50.harvard.edu/x/notes/5/",
+        "file": "harvard_cs50/05.md"
+      },
+      {
+        "title": "Week 6",
+        "url": "https://cs50.harvard.edu/x/notes/6/",
+        "file": "harvard_cs50/06.md"
+      },
+      {
+        "title": "Week 7",
+        "url": "https://cs50.harvard.edu/x/notes/7/",
+        "file": "harvard_cs50/07.md"
+      },
+      {
+        "title": "Week 8",
+        "url": "https://cs50.harvard.edu/x/notes/8/",
+        "file": "harvard_cs50/08.md"
+      },
+      {
+        "title": "Week 9",
+        "url": "https://cs50.harvard.edu/x/notes/9/",
+        "file": "harvard_cs50/09.md"
+      },
+      {
+        "title": "Week 10",
+        "url": "https://cs50.harvard.edu/x/notes/10/",
+        "file": "harvard_cs50/10.md"
+      }
+    ]
+  },
+  {
+    "id": "itmo_discrete",
+    "university": "ИТМО",
+    "title": "Дискретная математика (викиконспекты)",
+    "short": "Дискретная математика",
+    "subject": "Дискретная математика",
+    "semester": 2,
+    "lang": "ru",
+    "license": "Викиконспекты ИТМО (neerc.ifmo.ru), публичная вики; не распространяем",
+    "lectures": [
+      {
+        "title": "Определение отношения",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D1%8F",
+        "file": "itmo_discrete/01.md"
+      },
+      {
+        "title": "Отношение эквивалентности",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_%D1%8D%D0%BA%D0%B2%D0%B8%D0%B2%D0%B0%D0%BB%D0%B5%D0%BD%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+        "file": "itmo_discrete/02.md"
+      },
+      {
+        "title": "Отношение порядка",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D0%B0",
+        "file": "itmo_discrete/03.md"
+      },
+      {
+        "title": "Транзитивное замыкание",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A2%D1%80%D0%B0%D0%BD%D0%B7%D0%B8%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5_%D0%B7%D0%B0%D0%BC%D1%8B%D0%BA%D0%B0%D0%BD%D0%B8%D0%B5",
+        "file": "itmo_discrete/04.md"
+      },
+      {
+        "title": "Определение булевой функции",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5_%D0%B1%D1%83%D0%BB%D0%B5%D0%B2%D0%BE%D0%B9_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D0%B8",
+        "file": "itmo_discrete/05.md"
+      },
+      {
+        "title": "ДНФ",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%9D%D0%A4",
+        "file": "itmo_discrete/06.md"
+      },
+      {
+        "title": "КНФ",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9A%D0%9D%D0%A4",
+        "file": "itmo_discrete/07.md"
+      },
+      {
+        "title": "Полином Жегалкина",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9F%D0%BE%D0%BB%D0%B8%D0%BD%D0%BE%D0%BC_%D0%96%D0%B5%D0%B3%D0%B0%D0%BB%D0%BA%D0%B8%D0%BD%D0%B0",
+        "file": "itmo_discrete/08.md"
+      },
+      {
+        "title": "Формула включения-исключения",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B0_%D0%B2%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B8%D1%81%D0%BA%D0%BB%D1%8E%D1%87%D0%B5%D0%BD%D0%B8%D1%8F",
+        "file": "itmo_discrete/09.md"
+      },
+      {
+        "title": "Производящая функция",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%8F%D1%89%D0%B0%D1%8F_%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D1%8F",
+        "file": "itmo_discrete/10.md"
+      },
+      {
+        "title": "Числа Каталана",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A7%D0%B8%D1%81%D0%BB%D0%B0_%D0%9A%D0%B0%D1%82%D0%B0%D0%BB%D0%B0%D0%BD%D0%B0",
+        "file": "itmo_discrete/11.md"
+      },
+      {
+        "title": "Числа Стирлинга второго рода",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A7%D0%B8%D1%81%D0%BB%D0%B0_%D0%A1%D1%82%D0%B8%D1%80%D0%BB%D0%B8%D0%BD%D0%B3%D0%B0_%D0%B2%D1%82%D0%BE%D1%80%D0%BE%D0%B3%D0%BE_%D1%80%D0%BE%D0%B4%D0%B0",
+        "file": "itmo_discrete/12.md"
+      },
+      {
+        "title": "Алгоритм Хаффмана",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%90%D0%BB%D0%B3%D0%BE%D1%80%D0%B8%D1%82%D0%BC_%D0%A5%D0%B0%D1%84%D1%84%D0%BC%D0%B0%D0%BD%D0%B0",
+        "file": "itmo_discrete/13.md"
+      },
+      {
+        "title": "Расстояние Хэмминга",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A0%D0%B0%D1%81%D1%81%D1%82%D0%BE%D1%8F%D0%BD%D0%B8%D0%B5_%D0%A5%D1%8D%D0%BC%D0%BC%D0%B8%D0%BD%D0%B3%D0%B0",
+        "file": "itmo_discrete/14.md"
+      },
+      {
+        "title": "Основные определения теории графов",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B%D0%B5_%D0%BE%D0%BF%D1%80%D0%B5%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D1%82%D0%B5%D0%BE%D1%80%D0%B8%D0%B8_%D0%B3%D1%80%D0%B0%D1%84%D0%BE%D0%B2",
+        "file": "itmo_discrete/15.md"
+      },
+      {
+        "title": "Лемма о рукопожатиях",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9B%D0%B5%D0%BC%D0%BC%D0%B0_%D0%BE_%D1%80%D1%83%D0%BA%D0%BE%D0%BF%D0%BE%D0%B6%D0%B0%D1%82%D0%B8%D1%8F%D1%85",
+        "file": "itmo_discrete/16.md"
+      },
+      {
+        "title": "Двудольные графы",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B2%D1%83%D0%B4%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5_%D0%B3%D1%80%D0%B0%D1%84%D1%8B",
+        "file": "itmo_discrete/17.md"
+      }
+    ]
+  },
+  {
+    "id": "itmo_algorithms",
+    "university": "ИТМО",
+    "title": "Алгоритмы и структуры данных (викиконспекты)",
+    "short": "Алгоритмы и структуры данных",
+    "subject": "Алгоритмы",
+    "semester": 3,
+    "lang": "ru",
+    "license": "Викиконспекты ИТМО (neerc.ifmo.ru), публичная вики; не распространяем",
+    "lectures": [
+      {
+        "title": "Быстрая сортировка",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%91%D1%8B%D1%81%D1%82%D1%80%D0%B0%D1%8F_%D1%81%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0",
+        "file": "itmo_algorithms/01.md"
+      },
+      {
+        "title": "Сортировка слиянием",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D1%81%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC",
+        "file": "itmo_algorithms/02.md"
+      },
+      {
+        "title": "Сортировка подсчетом",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D0%BE%D1%80%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%BA%D0%B0_%D0%BF%D0%BE%D0%B4%D1%81%D1%87%D0%B5%D1%82%D0%BE%D0%BC",
+        "file": "itmo_algorithms/03.md"
+      },
+      {
+        "title": "Целочисленный двоичный поиск",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A6%D0%B5%D0%BB%D0%BE%D1%87%D0%B8%D1%81%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D0%B8%D1%87%D0%BD%D1%8B%D0%B9_%D0%BF%D0%BE%D0%B8%D1%81%D0%BA",
+        "file": "itmo_algorithms/04.md"
+      },
+      {
+        "title": "Стек",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D1%82%D0%B5%D0%BA",
+        "file": "itmo_algorithms/05.md"
+      },
+      {
+        "title": "Очередь",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9E%D1%87%D0%B5%D1%80%D0%B5%D0%B4%D1%8C",
+        "file": "itmo_algorithms/06.md"
+      },
+      {
+        "title": "Двоичная куча",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B2%D0%BE%D0%B8%D1%87%D0%BD%D0%B0%D1%8F_%D0%BA%D1%83%D1%87%D0%B0",
+        "file": "itmo_algorithms/07.md"
+      },
+      {
+        "title": "Хеш-таблица",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A5%D0%B5%D1%88-%D1%82%D0%B0%D0%B1%D0%BB%D0%B8%D1%86%D0%B0",
+        "file": "itmo_algorithms/08.md"
+      },
+      {
+        "title": "Разрешение коллизий",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A0%D0%B0%D0%B7%D1%80%D0%B5%D1%88%D0%B5%D0%BD%D0%B8%D0%B5_%D0%BA%D0%BE%D0%BB%D0%BB%D0%B8%D0%B7%D0%B8%D0%B9",
+        "file": "itmo_algorithms/09.md"
+      },
+      {
+        "title": "Фильтр Блума",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A4%D0%B8%D0%BB%D1%8C%D1%82%D1%80_%D0%91%D0%BB%D1%83%D0%BC%D0%B0",
+        "file": "itmo_algorithms/10.md"
+      },
+      {
+        "title": "АВЛ-дерево",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%90%D0%92%D0%9B-%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE",
+        "file": "itmo_algorithms/11.md"
+      },
+      {
+        "title": "Красно-черное дерево",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE-%D1%87%D0%B5%D1%80%D0%BD%D0%BE%D0%B5_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE",
+        "file": "itmo_algorithms/12.md"
+      },
+      {
+        "title": "Декартово дерево",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B5%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D0%B2%D0%BE_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BE",
+        "file": "itmo_algorithms/13.md"
+      },
+      {
+        "title": "Дерево отрезков. Построение",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BE_%D0%BE%D1%82%D1%80%D0%B5%D0%B7%D0%BA%D0%BE%D0%B2._%D0%9F%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B5%D0%BD%D0%B8%D0%B5",
+        "file": "itmo_algorithms/14.md"
+      },
+      {
+        "title": "Дерево Фенвика",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BE_%D0%A4%D0%B5%D0%BD%D0%B2%D0%B8%D0%BA%D0%B0",
+        "file": "itmo_algorithms/15.md"
+      },
+      {
+        "title": "Динамическое программирование",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5",
+        "file": "itmo_algorithms/16.md"
+      },
+      {
+        "title": "Задача о рюкзаке",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%97%D0%B0%D0%B4%D0%B0%D1%87%D0%B0_%D0%BE_%D1%80%D1%8E%D0%BA%D0%B7%D0%B0%D0%BA%D0%B5",
+        "file": "itmo_algorithms/17.md"
+      },
+      {
+        "title": "Мастер-теорема",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80-%D1%82%D0%B5%D0%BE%D1%80%D0%B5%D0%BC%D0%B0",
+        "file": "itmo_algorithms/18.md"
+      }
+    ]
+  },
+  {
+    "id": "itmo_probability",
+    "university": "ИТМО",
+    "title": "Теория вероятностей (викиконспекты)",
+    "short": "Теория вероятностей",
+    "subject": "Теория вероятностей",
+    "semester": 4,
+    "lang": "ru",
+    "license": "Викиконспекты ИТМО (neerc.ifmo.ru), публичная вики; не распространяем",
+    "lectures": [
+      {
+        "title": "Вероятностное пространство, элементарный исход, событие",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%92%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%BD%D0%BE%D0%B5_%D0%BF%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%BE%2C_%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%B0%D1%80%D0%BD%D1%8B%D0%B9_%D0%B8%D1%81%D1%85%D0%BE%D0%B4%2C_%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D0%B5",
+        "file": "itmo_probability/01.md"
+      },
+      {
+        "title": "Независимые события",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9D%D0%B5%D0%B7%D0%B0%D0%B2%D0%B8%D1%81%D0%B8%D0%BC%D1%8B%D0%B5_%D1%81%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F",
+        "file": "itmo_probability/02.md"
+      },
+      {
+        "title": "Условная вероятность",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A3%D1%81%D0%BB%D0%BE%D0%B2%D0%BD%D0%B0%D1%8F_%D0%B2%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8C",
+        "file": "itmo_probability/03.md"
+      },
+      {
+        "title": "Формула полной вероятности",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B0_%D0%BF%D0%BE%D0%BB%D0%BD%D0%BE%D0%B9_%D0%B2%D0%B5%D1%80%D0%BE%D1%8F%D1%82%D0%BD%D0%BE%D1%81%D1%82%D0%B8",
+        "file": "itmo_probability/04.md"
+      },
+      {
+        "title": "Формула Байеса",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D0%B0_%D0%91%D0%B0%D0%B9%D0%B5%D1%81%D0%B0",
+        "file": "itmo_probability/05.md"
+      },
+      {
+        "title": "Дискретная случайная величина",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B8%D1%81%D0%BA%D1%80%D0%B5%D1%82%D0%BD%D0%B0%D1%8F_%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D0%B0%D1%8F_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D0%BD%D0%B0",
+        "file": "itmo_probability/06.md"
+      },
+      {
+        "title": "Математическое ожидание случайной величины",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9C%D0%B0%D1%82%D0%B5%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B5_%D0%BE%D0%B6%D0%B8%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5_%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D0%BE%D0%B9_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D0%BD%D1%8B",
+        "file": "itmo_probability/07.md"
+      },
+      {
+        "title": "Дисперсия случайной величины",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%94%D0%B8%D1%81%D0%BF%D0%B5%D1%80%D1%81%D0%B8%D1%8F_%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D0%BE%D0%B9_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D0%BD%D1%8B",
+        "file": "itmo_probability/08.md"
+      },
+      {
+        "title": "Ковариация случайных величин",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9A%D0%BE%D0%B2%D0%B0%D1%80%D0%B8%D0%B0%D1%86%D0%B8%D1%8F_%D1%81%D0%BB%D1%83%D1%87%D0%B0%D0%B9%D0%BD%D1%8B%D1%85_%D0%B2%D0%B5%D0%BB%D0%B8%D1%87%D0%B8%D0%BD",
+        "file": "itmo_probability/09.md"
+      },
+      {
+        "title": "Неравенство Маркова",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9D%D0%B5%D1%80%D0%B0%D0%B2%D0%B5%D0%BD%D1%81%D1%82%D0%B2%D0%BE_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B0",
+        "file": "itmo_probability/10.md"
+      },
+      {
+        "title": "Схема Бернулли",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%A1%D1%85%D0%B5%D0%BC%D0%B0_%D0%91%D0%B5%D1%80%D0%BD%D1%83%D0%BB%D0%BB%D0%B8",
+        "file": "itmo_probability/11.md"
+      },
+      {
+        "title": "Марковская цепь",
+        "url": "https://neerc.ifmo.ru/wiki/index.php?title=%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D1%86%D0%B5%D0%BF%D1%8C",
+        "file": "itmo_probability/12.md"
+      }
+    ]
+  },
+  {
+    "id": "mipt_calculus",
+    "university": "МФТИ",
+    "title": "Методические пособия по математическому анализу",
+    "short": "Математический анализ",
+    "subject": "Математический анализ",
+    "semester": 2,
+    "lang": "ru",
+    "license": "© авторы / МФТИ; публично на сайте кафедры, не распространяем",
+    "lectures": [
+      {
+        "title": "Техника дифференцирования: n-я производная (Иванова)",
+        "url": "https://new.mipt.ru/upload/mathematics/study/methods/Ivanova(n-derivate).pdf",
+        "file": "mipt_calculus/01.pdf"
+      },
+      {
+        "title": "Неопределённый интеграл (Головко)",
+        "url": "https://old.mipt.ru/upload/Golovko.pdf",
+        "file": "mipt_calculus/02.pdf"
+      },
+      {
+        "title": "Несобственные интегралы (Иванова)",
+        "url": "https://old.mipt.ru/education/chair/mathematics/study/methods/%D0%9D%D0%98_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0%D0%A1%D0%92_%D1%87%D0%B5%D1%80%D0%BD%D0%BE%D0%B2%D0%B8%D0%BA.pdf",
+        "file": "mipt_calculus/03.pdf"
+      },
+      {
+        "title": "Сходимость несобственных интегралов (Кожевников)",
+        "url": "https://old.mipt.ru/education/chair/mathematics/study/uchebniki/kozhevnikov-arph0dybmbp.pdf",
+        "file": "mipt_calculus/04.pdf"
+      },
+      {
+        "title": "Функциональные последовательности и ряды (Иванова)",
+        "url": "https://old.mipt.ru/education/chair/mathematics/study/methods/%D0%A4%D0%9F%D0%B8%D0%A0_%D0%98%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B0.pdf",
+        "file": "mipt_calculus/05.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mipt_probability",
+    "university": "МФТИ",
+    "title": "Пособия по теории вероятностей (Самарова)",
+    "short": "Теория вероятностей",
+    "subject": "Теория вероятностей",
+    "semester": 3,
+    "lang": "ru",
+    "license": "© авторы / МФТИ; публично на сайте кафедры, не распространяем",
+    "lectures": [
+      {
+        "title": "Совместное распределение случайных величин",
+        "url": "https://old.mipt.ru/education/chair/mathematics/study/methods/%D0%A1%D0%A0%D0%A1%D0%92_%D0%A1%D0%B0%D0%BC%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%282%29.pdf",
+        "file": "mipt_probability/01.pdf"
+      },
+      {
+        "title": "Числовые характеристики случайных величин",
+        "url": "https://old.mipt.ru/education/chair/mathematics/study/methods/%D0%A7%D0%A5%D0%A1%D0%92_%D0%A1%D0%B0%D0%BC%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%282%29.pdf",
+        "file": "mipt_probability/02.pdf"
+      },
+      {
+        "title": "Неравенство Чебышева, закон больших чисел, схема Бернулли",
+        "url": "https://old.mipt.ru/education/chair/mathematics/study/methods/%D0%9D%D0%A7_%D0%97%D0%91%D0%A7_%D0%A1%D0%91_%D0%A1%D0%B0%D0%BC%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%282%29.pdf",
+        "file": "mipt_probability/03.pdf"
+      },
+      {
+        "title": "Характеристические функции, ЦПТ",
+        "url": "https://old.mipt.ru/education/chair/mathematics/study/methods/%D0%A5%D0%A4_%D0%A6%D0%9F%D0%A2_%D0%A1%D0%B0%D0%BC%D0%BE%D1%80%D0%BE%D0%B2%D0%B0.pdf",
+        "file": "mipt_probability/04.pdf"
+      }
+    ]
+  },
+  {
+    "id": "mipt_geometry",
+    "university": "МФТИ",
+    "title": "Пособия по аналитической геометрии и линейной алгебре",
+    "short": "Кривые и унитарные пространства",
+    "subject": "Линейная алгебра",
+    "semester": 2,
+    "lang": "ru",
+    "license": "© авторы / МФТИ; публично на сайте кафедры, не распространяем",
+    "lectures": [
+      {
+        "title": "Кривые (Беклемишев)",
+        "url": "https://old.mipt.ru/upload/medialibrary/a0a/beklemishev(2a5).pdf",
+        "file": "mipt_geometry/01.pdf"
+      },
+      {
+        "title": "Унитарные пространства (Ершов)",
+        "url": "https://old.mipt.ru/education/chair/mathematics/study/uchebniki/Unitary_sp.pdf",
+        "file": "mipt_geometry/02.pdf"
+      }
+    ]
+  },
+  {
+    "id": "stanford_cs229",
+    "university": "Stanford",
+    "title": "CS229 Machine Learning, main lecture notes",
+    "short": "CS229 Machine Learning",
+    "subject": "Машинное обучение",
+    "semester": 6,
+    "lang": "en",
+    "license": "© Stanford University; публично на cs229.stanford.edu, не распространяем",
+    "url": "https://cs229.stanford.edu/main_notes.pdf",
+    "file": "stanford_cs229.pdf"
+  }
+]

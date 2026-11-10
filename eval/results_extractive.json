@@ -1,0 +1,244 @@
+{
+  "mode": "extractive",
+  "sources": 19,
+  "lectures": 175,
+  "chunks": 6781,
+  "questions": 215,
+  "gold": {
+    "n": 105,
+    "recall@5": 0.8571428571428571,
+    "source_accuracy": 0.7333333333333333,
+    "answer_accuracy": 0.7904761904761904,
+    "false_refusals": 0.047619047619047616
+  },
+  "gold_by_type": {
+    "direct": {
+      "n": 85,
+      "recall@5": 0.9294117647058824,
+      "source_accuracy": 0.8,
+      "answer_accuracy": 0.8823529411764706,
+      "false_refusals": 0.023529411764705882
+    },
+    "paraphrase": {
+      "n": 8,
+      "recall@5": 0.75,
+      "source_accuracy": 0.625,
+      "answer_accuracy": 0.625,
+      "false_refusals": 0.125
+    },
+    "cross_lang": {
+      "n": 12,
+      "recall@5": 0.4166666666666667,
+      "source_accuracy": 0.3333333333333333,
+      "answer_accuracy": 0.25,
+      "false_refusals": 0.16666666666666666
+    }
+  },
+  "gold_by_university": {
+    "Harvard": {
+      "n": 10,
+      "recall@5": 0.7,
+      "source_accuracy": 0.6,
+      "answer_accuracy": 0.5,
+      "false_refusals": 0.1
+    },
+    "MIT": {
+      "n": 13,
+      "recall@5": 1.0,
+      "source_accuracy": 0.8461538461538461,
+      "answer_accuracy": 0.9230769230769231,
+      "false_refusals": 0.0
+    },
+    "University of Oxford": {
+      "n": 15,
+      "recall@5": 0.4666666666666667,
+      "source_accuracy": 0.4666666666666667,
+      "answer_accuracy": 0.4666666666666667,
+      "false_refusals": 0.2
+    },
+    "ИТМО": {
+      "n": 3,
+      "recall@5": 1.0,
+      "source_accuracy": 1.0,
+      "answer_accuracy": 0.6666666666666666,
+      "false_refusals": 0.0
+    },
+    "МГТУ": {
+      "n": 15,
+      "recall@5": 0.8666666666666667,
+      "source_accuracy": 0.8,
+      "answer_accuracy": 0.8,
+      "false_refusals": 0.0
+    },
+    "МФТИ": {
+      "n": 24,
+      "recall@5": 0.9583333333333334,
+      "source_accuracy": 0.75,
+      "answer_accuracy": 0.9583333333333334,
+      "false_refusals": 0.0
+    },
+    "НИЯУ МИФИ": {
+      "n": 25,
+      "recall@5": 0.96,
+      "source_accuracy": 0.8,
+      "answer_accuracy": 0.88,
+      "false_refusals": 0.04
+    }
+  },
+  "gold_by_subject": {
+    "Алгоритмы": {
+      "n": 15,
+      "recall@5": 1.0,
+      "source_accuracy": 0.8666666666666667,
+      "answer_accuracy": 0.8666666666666667,
+      "false_refusals": 0.0
+    },
+    "Линейная алгебра": {
+      "n": 31,
+      "recall@5": 0.7096774193548387,
+      "source_accuracy": 0.6129032258064516,
+      "answer_accuracy": 0.7096774193548387,
+      "false_refusals": 0.0967741935483871
+    },
+    "Программирование": {
+      "n": 25,
+      "recall@5": 0.8,
+      "source_accuracy": 0.72,
+      "answer_accuracy": 0.68,
+      "false_refusals": 0.04
+    },
+    "Теория вероятностей": {
+      "n": 9,
+      "recall@5": 1.0,
+      "source_accuracy": 0.7777777777777778,
+      "answer_accuracy": 1.0,
+      "false_refusals": 0.0
+    },
+    "Физика": {
+      "n": 25,
+      "recall@5": 0.96,
+      "source_accuracy": 0.8,
+      "answer_accuracy": 0.88,
+      "false_refusals": 0.04
+    }
+  },
+  "gold_by_semester": {
+    "1–2 семестр": {
+      "n": 81,
+      "recall@5": 0.8148148148148148,
+      "source_accuracy": 0.7037037037037037,
+      "answer_accuracy": 0.7530864197530864,
+      "false_refusals": 0.06172839506172839
+    },
+    "3–4 семестр": {
+      "n": 24,
+      "recall@5": 1.0,
+      "source_accuracy": 0.8333333333333334,
+      "answer_accuracy": 0.9166666666666666,
+      "false_refusals": 0.0
+    }
+  },
+  "auto": {
+    "n": 90,
+    "recall@5": 0.9222222222222223,
+    "source_accuracy": 0.8222222222222222,
+    "answer_accuracy": 0.9222222222222223,
+    "false_refusals": 0.0
+  },
+  "auto_by_subject": {
+    "Алгоритмы": {
+      "n": 4,
+      "recall@5": 1.0,
+      "source_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "false_refusals": 0.0
+    },
+    "Дискретная математика": {
+      "n": 15,
+      "recall@5": 0.8,
+      "source_accuracy": 0.8,
+      "answer_accuracy": 0.8666666666666667,
+      "false_refusals": 0.0
+    },
+    "Дифференциальные уравнения": {
+      "n": 1,
+      "recall@5": 1.0,
+      "source_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "false_refusals": 0.0
+    },
+    "Линейная алгебра": {
+      "n": 9,
+      "recall@5": 1.0,
+      "source_accuracy": 0.8888888888888888,
+      "answer_accuracy": 1.0,
+      "false_refusals": 0.0
+    },
+    "Математический анализ": {
+      "n": 8,
+      "recall@5": 1.0,
+      "source_accuracy": 0.875,
+      "answer_accuracy": 0.875,
+      "false_refusals": 0.0
+    },
+    "Машинное обучение": {
+      "n": 3,
+      "recall@5": 1.0,
+      "source_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "false_refusals": 0.0
+    },
+    "Программирование": {
+      "n": 9,
+      "recall@5": 0.8888888888888888,
+      "source_accuracy": 0.5555555555555556,
+      "answer_accuracy": 0.8888888888888888,
+      "false_refusals": 0.0
+    },
+    "Теория вероятностей": {
+      "n": 8,
+      "recall@5": 0.875,
+      "source_accuracy": 0.875,
+      "answer_accuracy": 1.0,
+      "false_refusals": 0.0
+    },
+    "Физика": {
+      "n": 33,
+      "recall@5": 0.9393939393939394,
+      "source_accuracy": 0.8181818181818182,
+      "answer_accuracy": 0.9090909090909091,
+      "false_refusals": 0.0
+    }
+  },
+  "auto_by_semester": {
+    "1–2 семестр": {
+      "n": 74,
+      "recall@5": 0.918918918918919,
+      "source_accuracy": 0.7972972972972973,
+      "answer_accuracy": 0.9054054054054054,
+      "false_refusals": 0.0
+    },
+    "3–4 семестр": {
+      "n": 13,
+      "recall@5": 0.9230769230769231,
+      "source_accuracy": 0.9230769230769231,
+      "answer_accuracy": 1.0,
+      "false_refusals": 0.0
+    },
+    "5–6 семестр": {
+      "n": 3,
+      "recall@5": 1.0,
+      "source_accuracy": 1.0,
+      "answer_accuracy": 1.0,
+      "false_refusals": 0.0
+    }
+  },
+  "refusals": {
+    "out_of_scope": 1.0,
+    "near_miss": 0.8571428571428571,
+    "all": 0.9,
+    "n": 20
+  },
+  "latency_p95_ms": 5,
+  "latency_median_ms": 2
+}
