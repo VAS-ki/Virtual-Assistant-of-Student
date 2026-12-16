@@ -24,7 +24,6 @@ from bot.handlers.quiz import stars
 from bot.middlewares import UserMiddleware
 from bot.services import library
 from bot.services.agents import NOT_STUDY, ExamAgent, GeneralAgent, QAAgent, SummaryAgent
-from bot.services.llm import GigaChatClient
 
 ROOT = Path(__file__).resolve().parent.parent
 LECTURE = ROOT / "tests" / "fixtures" / "lecture.md"
@@ -61,11 +60,11 @@ class FakeSession(BaseSession):
         yield self.payload.read_bytes()
 
 
-class FakeGigaChat(GigaChatClient):
+class FakeGigaChat:
     """Заглушка GigaChat для агента общих знаний: сеть не нужна."""
 
-    def __init__(self) -> None:
-        super().__init__("fake-key", "GIGACHAT_API_PERS", "GigaChat", False)
+    def __init__(self, enabled: bool = True) -> None:
+        self.enabled = enabled
 
     async def chat(self, messages, temperature: float = 0.2, max_tokens: int = 1024) -> str:
         question = messages[-1]["content"].lower()
@@ -121,7 +120,7 @@ async def main() -> None:
     full_catalog = library.catalog
     library.catalog = lambda: [c for c in full_catalog() if c.files[0][1].parent == library.LIBRARY_DIR]
     await library.sync(db)
-    llm = GigaChatClient("", "GIGACHAT_API_PERS", "GigaChat", False)   # без ключа — офлайн-режим
+    llm = FakeGigaChat(enabled=False)
     session = FakeSession()
     bot = Bot("123456:TEST", session=session)
     dp = Dispatcher(storage=MemoryStorage())
@@ -179,10 +178,13 @@ async def scenarios(h: Harness, db: Database) -> None:
     check(any("от простых к сложным" in o for o in out), "предупреждение о порядке вопросов")
     levels = []
     for _ in range(6):
-        q = next((o for o in out if "сложность" in o), None)
+        # Эталон предыдущего ответа тоже может содержать слово «сложность».
+        q = next((o for o in out if o.startswith("<b>Вопрос ")), None)
         if not q:
             break
-        levels.append(q.split("сложность ")[1].split("\n")[0].count("●"))
+        scale = q.splitlines()[0].split(" · сложность ")[-1]
+        assert scale in {"●" * i + "○" * (5 - i) for i in range(1, 6)}, scale
+        levels.append(scale.count("●"))
         out = await h.text(t.BTN_SKIP)
     check(len(levels) >= 3 and levels == sorted(levels), "вопросы идут по возрастанию сложности")
     await h.text(t.BTN_FINISH_QUIZ)
@@ -191,7 +193,7 @@ async def scenarios(h: Harness, db: Database) -> None:
                    "в соответствие квадратной матрице и меняет знак при перестановке строк. " * 3,
                    semester=sem, position=pos)
              for i, (sem, pos) in enumerate([(5, 0.5), (1, 0.9), (3, 0.1), (1, 0.0), (7, 1.0), (3, 0.8)])]
-    questions = await ExamAgent(GigaChatClient("", "s", "m", False)).generate(mixed, 6)
+    questions = await ExamAgent(FakeGigaChat(enabled=False)).generate(mixed, 6)
     difficulties = [q.difficulty for q in questions]
     check(difficulties == sorted(difficulties) and difficulties[0] < 2 < difficulties[-1],
           "вопросы разных семестров отсортированы от простых к сложным")
